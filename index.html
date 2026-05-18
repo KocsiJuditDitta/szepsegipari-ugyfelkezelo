@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Időpontfoglalás - Szépségszalon</title>
+</head>
+<body>
+
+    <h1>Időpontfoglalás a Szalonba</h1>
+    <p>Kérjük, adja meg az adatait és válasszon szolgáltatást!</p>
+
+    <!-- Foglalási űrlap -->
+    <form action="#" method="POST">
+        
+        <!-- 1. Vendég adatai (Összekötve a vendegek táblával) -->
+        <label for="nev">Teljes név:</label><br>
+        <input type="text" id="nev" name="nev" required placeholder="Kovács Mária"><br><br>
+
+        <label for="telefon">Telefonszám:</label><br>
+        <input type="tel" id="telefon" name="telefon" required placeholder="+36 30 123 4567"><br><br>
+
+        <!-- 2. Szolgáltatás kiválasztása (Összekötve a szolgaltatasok táblával) -->
+        <label for="szolgaltatas">Válasszon szolgáltatást:</label><br>
+        <select id="szolgaltatas" name="szolgaltatas" required>
+            <option value="">-- Kérjük válasszon --</option>
+            <option value="1">Műköröm építés (120 perc - 8000 Ft)</option>
+            <option value="2">Alkalmi smink (60 perc - 6000 Ft)</option>
+            <option value="3">Ruhaigazítás / Szabás (90 perc - 5000 Ft)</option>
+        </select><br><br>
+
+        <!-- 3. Időpont kiválasztása (Összekötve az idopontok táblával) -->
+        <label for="idopont">Kívánt időpont:</label><br>
+        <input type="datetime-local" id="idopont" name="idopont" required><br><br>
+
+        <!-- Küldés gomb -->
+        <button type="submit">Időpont foglalása</button>
+
+    </form>
+
+</body>
+</html>
